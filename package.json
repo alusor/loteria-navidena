@@ -1,0 +1,25 @@
+{
+  "name": "loteria-navidena",
+  "version": "1.0.0",
+  "description": "Loteria Mexicana con tematica navidena - Juego multijugador",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "keywords": [
+    "loteria",
+    "navidad",
+    "p5js",
+    "socketio",
+    "multiplayer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.1"
+  }
+}
